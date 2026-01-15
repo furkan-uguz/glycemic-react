@@ -16,7 +16,7 @@ Yiyecek ve içeceklerin glisemik oranları,besin değerleri vb. detaylarına ula
 
 Bu proje aşağıdaki proje ile ilişkilidir;
 
-[Glycemic WebAPI](https://github.com/furkan3458/glycemic-spring)
+[Glycemic WebAPI](https://github.com/furkan-uguz/glycemic-spring)
 
   
 ## Bilgisayarınızda Çalıştırın
@@ -24,7 +24,7 @@ Bu proje aşağıdaki proje ile ilişkilidir;
 Projeyi klonlayın
 
 ```bash
-  git clone https://github.com/furkan3458/glycemic-react
+  git clone https://github.com/furkan-uguz/glycemic-react
 ```
 
 Proje dizinine gidin
